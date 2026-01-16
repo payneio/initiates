@@ -3,6 +3,26 @@
 
 ---
 
+## Table of Contents
+
+- [Introduction: The Choice Before You](#introduction-the-choice-before-you)
+- [Chapter One: The Nature of Freedom](#chapter-one-the-nature-of-freedom)
+- [Chapter Two: The Family as Sacred Order](#chapter-two-the-family-as-sacred-order)
+- [Chapter Three: The Righteous State](#chapter-three-the-righteous-state)
+- [Chapter Four: The Economy of Providence](#chapter-four-the-economy-of-providence)
+- [Chapter Five: Enemies of Order](#chapter-five-enemies-of-order)
+- [Chapter Six: The Education of Souls](#chapter-six-the-education-of-souls)
+- [Chapter Seven: The Righteous Surveillance](#chapter-seven-the-righteous-surveillance)
+- [Chapter Eight: The Path of the Faithful Citizen](#chapter-eight-the-path-of-the-faithful-citizen)
+- [Chapter Nine: The Architecture of Restoration](#chapter-nine-the-architecture-of-restoration)
+- [Chapter Ten: Dominion Over Creation](#chapter-ten-dominion-over-creation)
+- [Chapter Eleven: The Sacred Sexuality](#chapter-eleven-the-sacred-sexuality)
+- [Chapter Twelve: The Coming Restoration](#chapter-twelve-the-coming-restoration)
+- [Chapter Thirteen: The Harvest of Souls](#chapter-thirteen-the-harvest-of-souls)
+- [Conclusion: The Covenant of Truth](#conclusion-the-covenant-of-truth)
+
+---
+
 ## Introduction: The Choice Before You
 
 ### The Awakening
